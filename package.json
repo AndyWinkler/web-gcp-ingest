@@ -1,0 +1,19 @@
+{
+  "name": "@globiz/gcp-ingest",
+  "version": "1.0.0",
+  "description": "Shared GCP lead ingest utility for GloBiz web properties",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@cloudflare/workers-types": "^4.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}
